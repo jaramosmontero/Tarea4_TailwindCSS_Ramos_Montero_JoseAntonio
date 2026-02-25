@@ -1,0 +1,51 @@
+// Define estilos base aquí
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: $fuente-principal;
+    color: $color-texto;
+    background-color: $color-fondo;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: $padding-base;
+    width: 100%;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: $fuente-titulo;
+    color: $color-primario;
+    margin-bottom: $margin-base;
+}
+
+p {
+    margin-bottom: $margin-base;
+}
+
+a {
+    color: $color-primario;
+    text-decoration: none;
+    transition: color 0.3s ease;
+
+    &:hover {
+        color: darken($color-primario, 10%);
+        text-decoration: underline;
+    }
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 $padding-base;
+}

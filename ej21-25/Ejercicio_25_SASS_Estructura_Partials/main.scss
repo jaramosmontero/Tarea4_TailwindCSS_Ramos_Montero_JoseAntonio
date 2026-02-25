@@ -1,0 +1,10 @@
+// Importa tus parciales aquí
+// @import ...
+@import 'variables';
+@import 'base';
+@import 'header';
+// Añade estilos específicos debajo
+header {
+        border-bottom: 3px solid $color-secundario;
+}
+

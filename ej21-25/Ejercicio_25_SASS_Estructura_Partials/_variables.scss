@@ -1,0 +1,27 @@
+// Define tus variables aquí
+
+// Colores principales
+$color-primario: #3498db;
+$color-secundario: #2ecc71;
+$color-texto: #333;
+$color-fondo: #f9f9f9;
+$color-header: #34495e;
+$color-footer: #2c3e50;
+
+// Tipografía
+$fuente-principal: 'Arial', sans-serif;
+$fuente-titulo: 'Helvetica', sans-serif;
+
+// Espaciado
+$padding-base: 20px;
+$margin-base: 15px;
+$border-radius: 4px;
+
+// Breakpoints responsive
+$breakpoint-mobile: 480px;
+$breakpoint-tablet: 768px;
+$breakpoint-desktop: 1024px;
+
+// Sombras
+$sombra-suave: 0 2px 5px rgba(0,0,0,0.1);
+$sombra-media: 0 5px 15px rgba(0,0,0,0.2);
